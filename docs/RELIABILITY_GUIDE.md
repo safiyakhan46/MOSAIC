@@ -6,7 +6,7 @@ pip install -r requirements.txt pytest
 pytest -q                      # 10 tests on fake data, should all pass
 python run_reliability.py      # uses mimic_path in config.yaml (the demo)
 ```
-Outputs: `reports/reliability_summary.md`, `reports/r1-r3_*.csv` (git-ignored), and `reports/figures/05-07_*.png`.
+Outputs: `reports/reliability_summary.md`, `reports/r1-r3_*.csv` (aggregate results), and `reports/figures/05-07_*.png`.
 
 If the CI badge at the top of the README stays grey, check that the repo name in the badge URL matches your GitHub repo (it assumes `safiyakhan46/mosaic`).
 

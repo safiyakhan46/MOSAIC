@@ -85,7 +85,7 @@ src/reliability.py   calibration, cluster bootstrap, conformal prediction
 tests/make_fake_mimic.py   fake MIMIC-style data for testing
 tests/test_*.py      unit tests, cohort rules, future-leakage test, end-to-end run
 .github/workflows/   CI: runs pytest on every push (fake data only)
-reports/             outputs (results.csv is git-ignored)
+reports/             outputs (aggregate results only, no patient-level data)
 ```
 
 ## Data use

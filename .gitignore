@@ -1,0 +1,14 @@
+# Data is downloaded or generated locally, never committed
+data/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Local files
+.streamlit/secrets.toml
+.env
+.DS_Store
