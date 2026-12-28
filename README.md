@@ -52,7 +52,7 @@ pytest -q
 ```
 
 ## Pilot results (MIMIC-IV demo, 100 patients)
-Logistic regression AUPRC rose from **0.374 to 0.477** when cross-visit history was added. Under a patient-level bootstrap the gain is **+0.099 (95% CI −0.010 to +0.185)**: consistently positive, but not yet conclusive with 95 patients. The gain is concentrated in patients with 3+ prior admissions. At a guaranteed 90% coverage, history lets the model confidently rule out deterioration for 28% of discharges vs 18% without it. LightGBM showed no gain at this size. Pilot only; see [docs/RESULTS_demo.md](docs/RESULTS_demo.md).
+Logistic regression AUPRC rose from **0.374 to 0.477** when cross-visit history was added. Under a patient-level bootstrap the gain is **+0.099 (95% CI −0.010 to +0.185)**: consistently positive, but not yet conclusive with 95 patients. The gain is concentrated in patients with 3+ prior admissions. At a target 90% coverage, history lets the model confidently rule out deterioration for 28% of discharges vs 18% without it. LightGBM showed no gain at this size. Pilot only; see [docs/RESULTS_demo.md](docs/RESULTS_demo.md).
 
 > **Two sets of AUPRC figures.** 0.374 and 0.477 are averages across five repeated cross-validation runs. The [live demo](https://mosaic-demo.streamlit.app) and my portfolio quote **0.377 and 0.475**, which come from the bootstrap analysis: each patient's scores are first averaged over the repeats, then scored once. The conclusion is the same.
 
